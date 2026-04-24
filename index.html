@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>SEPTEMBER CLAN TIERS</title>
+
+  <style>
+    body {
+      background: #0a0a0a;
+      color: white;
+      font-family: Arial;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 30px;
+    }
+
+    h1 {
+      margin-bottom: 25px;
+      font-size: 28px;
+    }
+
+    /* GRID */
+    .header, .row {
+      display: grid;
+      grid-template-columns: 40px 320px repeat(5, 90px);
+      align-items: center;
+      width: 900px;
+      padding: 12px 16px;
+    }
+
+    .header {
+      color: #888;
+      font-size: 13px;
+      margin-bottom: 8px;
+    }
+
+    .row {
+      position: relative;
+      background: #111;
+      border-radius: 12px;
+      margin: 6px 0;
+      overflow: hidden;
+      transition: 0.2s;
+    }
+
+    .row:hover {
+      background: #1a1a1a;
+      transform: translateY(-2px) scale(1.01);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+    }
+
+    /* 🔥 PERFECT SKIN FIX */
+    .skin-bg {
+      position: absolute;
+      left: 0;
+      top: 40%;
+      width: 140px;
+      height: 120px; /* fixed height */
+      transform: translateY(-50%);
+      overflow: hidden;
+      opacity: 100;
+      z-index: 1;
+    }
+
+    .skin-bg img {
+  width: 140px;
+  height: auto;
+  transform: translateY(30px);
+}
+
+    /* TEXT */
+    .player {
+      font-weight: 600;
+      padding-left: 130px; /* spacing from skin */
+      position: relative;
+      z-index: 2;
+    }
+
+    .tier {
+      text-align: center;
+      font-weight: 600;
+      font-size: 14px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .sub {
+      font-size: 10px;
+      color: #777;
+    }
+
+    .ht { color: #a855f7; }
+    .lt { color: #eab308; }
+    .empty { color: #555; }
+  </style>
+</head>
+
+<body>
+
+<h1>SEPTEMBER CLAN TIERS</h1>
+
+<div class="header">
+  <div>#</div>
+  <div>Overall</div>
+  <div>Nodebuff</div>
+  <div>BUHC</div>
+  <div>Skywars</div>
+  <div>Mace</div>
+  <div>Sumo</div>
+</div>
+
+<!-- ROWS -->
+
+<div class="row">
+  <div class="skin-bg"><img src="skin.png"></div>
+  <div>#1</div>
+  <div class="player">PlokenV</div>
+  <div class="tier lt">LT1<div class="sub">(Peak HT1)</div></div>
+  <div class="tier lt">LT2<div class="sub">(Peak LT1)</div></div>
+  <div class="tier lt">LT2</div>
+  <div class="tier lt">LT2</div>
+  <div class="tier lt">LT3</div>
+</div>
+
+<div class="row">
+  <div class="skin-bg"><img src="skin.png"></div>
+  <div>#2</div>
+  <div class="player">Xx Jet xX</div>
+  <div class="tier ht">HT3</div>
+  <div class="tier empty">—</div>
+  <div class="tier ht">HT2<div class="sub">(Peak LT1)</div></div>
+  <div class="tier empty">—</div>
+  <div class="tier empty">—</div>
+</div>
+
+<div class="row">
+  <div class="skin-bg"><img src="skin.png"></div>
+  <div>#3</div>
+  <div class="player">XDGamerz</div>
+  <div class="tier empty">—</div>
+  <div class="tier empty">—</div>
+  <div class="tier empty">—</div>
+  <div class="tier empty">—</div>
+  <div class="tier empty">—</div>
+</div>
+
+<div class="row">
+  <div class="skin-bg"><img src="skin.png"></div>
+  <div>#4</div>
+  <div class="player">Eozah</div>
+  <div class="tier lt">LT1</div>
+  <div class="tier empty">—</div>
+  <div class="tier empty">—</div>
+  <div class="tier empty">—</div>
+  <div class="tier empty">—</div>
+</div>
+
+<div class="row">
+  <div class="skin-bg"><img src="skin.png"></div>
+  <div>#5</div>
+  <div class="player">Lunqrar</div>
+  <div class="tier lt">LT1<div class="sub">(Peak HT1)</div></div>
+  <div class="tier ht">HT4</div>
+  <div class="tier ht">HT4</div>
+  <div class="tier empty">—</div>
+  <div class="tier lt">LT3</div>
+</div>
+
+<div class="row">
+  <div class="skin-bg"><img src="skin.png"></div>
+  <div>#6</div>
+  <div class="player">Bad Depthh</div>
+  <div class="tier lt">LT3</div>
+  <div class="tier empty">—</div>
+  <div class="tier empty">—</div>
+  <div class="tier empty">—</div>
+  <div class="tier empty">—</div>
+</div>
+
+</body>
+</html>
